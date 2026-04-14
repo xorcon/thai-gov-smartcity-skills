@@ -11,8 +11,6 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.11'
-      - name: Install PyYAML
-        run: python -m pip install pyyaml
       - name: Package all skills
         run: bash scripts/package_all.sh
       - name: Upload dist
@@ -20,3 +18,4 @@ jobs:
         with:
           name: packaged-skills
           path: dist/
+          if-no-files-found: error

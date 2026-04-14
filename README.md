@@ -45,6 +45,7 @@ This repository uses **canonical shared references + version-locked per-skill co
 - validate all: `bash scripts/validate_all.sh`
 - package one skill: `bash scripts/package_skill.sh skills/<skill-name>`
 - package all: `bash scripts/package_all.sh`
+- all validation and packaging tooling is repo-local and intended to run on normal local environments plus GitHub-hosted `ubuntu-latest` runners
 
 ## Installation model
 Use this repository as a monorepo for source control and review, but package and upload **one skill at a time**.

@@ -2,7 +2,7 @@
 set -euo pipefail
 
 REPO_ROOT="$(cd "$(dirname "$0")/.." && pwd)"
-python "$REPO_ROOT/scripts/sync_shared_refs.py"
+python3 "$REPO_ROOT/scripts/sync_shared_refs.py"
 for d in "$REPO_ROOT"/skills/*; do
   [ -d "$d" ] || continue
   rel="${d#$REPO_ROOT/}"
