@@ -1,0 +1,3 @@
+interface:
+  display_name: "TOR / SOW Drafter"
+  short_description: "Draft Thai public-sector TOR and SOW packages from approved scope, KPI, and normalized requirements."

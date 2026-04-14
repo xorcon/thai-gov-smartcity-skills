@@ -1,0 +1,11 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+REPO_ROOT="$(cd "$(dirname "$0")/.." && pwd)"
+for d in "$REPO_ROOT"/skills/*; do
+  [ -d "$d" ] || continue
+  rel="${d#$REPO_ROOT/}"
+  bash "$REPO_ROOT/scripts/package_skill.sh" "$rel"
+done
+
+echo "all skills packaged"

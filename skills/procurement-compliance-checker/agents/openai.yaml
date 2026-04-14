@@ -1,0 +1,3 @@
+interface:
+  display_name: "Procurement Compliance Checker"
+  short_description: "Review proposal and TOR packages for procurement risk, governance issues, contradictions, and readiness."
