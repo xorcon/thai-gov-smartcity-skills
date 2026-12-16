@@ -1,6 +1,6 @@
 ---
 name: tor-sow-drafter
-description: draft thai public-sector tor and sow packages using approved scope, authoritative kpi, and normalized requirements. use when the user needs scope of work, deliverables, acceptance criteria, milestone logic, or vendor-neutral tor structure suitable for procurement review.
+description: draft thai public-sector tor and sow packages using approved scope, authoritative kpi, and normalized requirements. use when the user needs scope of work, deliverables, acceptance criteria, milestone logic, or vendor-neutral tor structure suitable for procurement review. also use for thai equipment tor revisions (ปรับ tor รายอุปกรณ์), datasheet mapping, bom reconciliation, and merge-ready technical annexes from normalized requirements.
 ---
 
 # Role
@@ -28,6 +28,11 @@ Do not activate when:
 - the technical requirements are still vendor-authored or brand-biased
 - pathway context is entirely unknown for a final draft
 - the user wants only a compliance/risk review
+
+## Choose the requested output
+- For a full TOR/SOW, follow the complete workflow below.
+- For a technical annex or revision, use the same input and review gates. Read the current baseline and the latest confirmed changes. Return only the requested sections and keep the rest of the package intact. Do not add payment terms or acceptance chapters to a standalone equipment extract.
+- For equipment, sizing, datasheet evidence, or consolidation into another TOR, apply `references/equipment-drafting.md` before drafting and again at final review. For language-only work preserve quantities, thresholds, units, scope and obligation strength. Report technical conflicts separately.
 
 ## Required inputs
 Require:
@@ -73,7 +78,7 @@ If the user explicitly asks for a non-final structural draft, proceed with marke
 5. Cross-check the draft against the authoritative KPI package using `references/kpi-taxonomy.md` where needed.
 6. Ensure every deliverable maps to acceptance evidence and every payment event maps to an observable output.
 7. Remove ambiguity, marketing language, brand-lock patterns, and undefined phrases.
-8. Append risk-marked clauses and gap flags.
+8. Keep risk-marked clauses and gap flags in a separate internal review record. Block final release for material gaps. Preserve required review and approval procedures.
 9. Run the quality gates before returning output.
 
 ## Output structure
@@ -88,7 +93,7 @@ Use this default structure unless the user provides a stricter required format:
 - acceptance criteria matrix
 - milestones / payment linkage table
 - warranty / maintenance notes
-- gap flags and human-verify clauses
+- separate internal review record with gap flags and human-verify clauses
 
 ## Handoff contract
 Downstream receiver:
@@ -126,6 +131,12 @@ TOR language must remain vendor-neutral and open to fair competition, using `ref
 ### QG-TOR-04
 Payment logic must be linked to completed, reviewable outputs rather than vague progress language.
 
+### QG-TOR-05
+For equipment, map each atomic requirement to appropriate evidence. Verify each standalone product section remains intelligible after renumbering. Keep stable internal IDs for traceability.
+
+### QG-TOR-06
+Reconcile quantities, capacity, port use, licences and dependencies across the revised document, BOM and acceptance evidence. Distinguish design targets from measured results. Identify unverified items and affected artifacts that were unavailable.
+
 ## Human review gate
 Require human review before external use for:
 - procurement pathway and clause applicability
@@ -136,6 +147,7 @@ Require human review before external use for:
 
 ## Reference files
 Read only what is needed for the current step:
+- `references/equipment-drafting.md` for equipment clauses, evidence, sizing and revision checks
 - `references/thai-tor-template.md` for section structure and drafting rules
 - `references/neutrality-rules.md` for vendor-neutral rewriting rules
 - `references/procurement-pathway-matrix.md` for pathway-sensitive routing
